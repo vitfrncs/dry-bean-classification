@@ -10,6 +10,11 @@ DECIDE: quais transformações aplicar"""
 # selção de atributos e transformações logaritmas 
 
 
+from sklearn.preprocessing import StandardScaler
+
+from sklearn.pipeline import Pipeline
+
+
 def build_pipeline(classifier, scale_features=False):
     """Constrói pipeline de classificação com padronização
         Args:
