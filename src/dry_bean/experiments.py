@@ -12,7 +12,7 @@ from .models import get_model_configs
 from .preprocessing import build_pipeline
 
 
-def run_experiments(X_train, y_train):
+def run_experiments(X_train, y_train, use_smote=False):
     """Executa a busca de hiperparâmetros com validação cruzada estratificada."""
 
     configs = get_model_configs()
@@ -27,7 +27,8 @@ def run_experiments(X_train, y_train):
     for name, config in configs.items():
         pipeline = build_pipeline(
             estimator=config["estimator"],
-            scale_features=config["scale_features"]
+            scale_features=config["scale_features"],
+            use_smote=use_smote
         )
 
         search = GridSearchCV(
@@ -35,7 +36,7 @@ def run_experiments(X_train, y_train):
             param_grid=config["param_grid"],
             scoring="f1_macro",
             cv=cv,
-            n_jobs=-1
+            n_jobs=2
         )
 
         search.fit(X_train, y_train)
