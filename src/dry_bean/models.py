@@ -13,49 +13,35 @@ from sklearn.tree import DecisionTreeClassifier
 # E SE ADICIONARMOS PREPROCESSAMENTE MAIS ESPECIFICO PRA CADA MODELO, TEM QUE MUDAR !!!1
 
 
-def get_model_configs() -> dict:
-    """Retorna os classificadores e suas configurações experimentais.
-    
-    Retorna: dicionário com configurações dos modelos"""
-
+def get_model_configs():
+    """Retorna cada modelo com duas configurações de um hiperparâmetro."""
     return {
         "knn": {
             "estimator": KNeighborsClassifier(),
             "scale_features": True,
             "param_grid": {
-                "classifier__n_neighbors": [3, 7]
-            }
+                "classifier__n_neighbors": [3, 15],
+            },
         },
-
         "svm": {
-            "estimator": SVC(kernel="rbf"),
+            "estimator": SVC(kernel="rbf", gamma="scale"),
             "scale_features": True,
             "param_grid": {
-                "classifier__C": [1, 10]
-            }
+                "classifier__C": [0.1, 10],
+            },
         },
-
-        # "random_forest": { # A mineração pediu 2 dados em aula e dois não.
-        #     "estimator": RandomForestClassifier(random_state=42),
-        #     "scale_features": False,
-        #     "param_grid": {
-        #         "classifier__n_estimators": [100, 300]
-        #     }
-        # },
-
         "logistic_regression": {
             "estimator": LogisticRegression(max_iter=2000),
             "scale_features": True,
             "param_grid": {
-                "classifier__C": [0.1, 10]
-            }
+                "classifier__C": [0.1, 10],
+            },
         },
-
         "decision_tree": {
             "estimator": DecisionTreeClassifier(random_state=42),
-            "scale_features": True,
+            "scale_features": False,
             "param_grid": {
-                "classifier__max_depth": [None, 10, 20]
-            }
-        }
+                "classifier__max_depth": [10, None],
+            },
+        },
     }

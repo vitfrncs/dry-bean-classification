@@ -5,10 +5,6 @@ DECIDE: quais transformações aplicar"""
 # Falaram pra usar Pipeline em vez de criar quatro funções diferentes pra cada classificador
 # achei chocante ! Bafônico
 
-# versão basica que só tem tratamento das escalas
-# depois tem que ver se vale a pena adicionar: tratamento de outliers, balanceamento de classes
-# seleção de atributos e transformações logaritmas 
-
 from imblearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 from imblearn.over_sampling import SMOTE

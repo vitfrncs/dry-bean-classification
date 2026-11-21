@@ -1,10 +1,9 @@
 """Executar validação cruzada (ACHO?), selecionar hiperparâmetros e avaliar os modelos
 
+
 DECIDE: como treinar, validar e comparar modelos"""
 
-# ESSE EU COPIEI DO CHATGPT NAO REVISEI NADA NENHUM PENSAMENTO PASSOU POR ESSE CEREBRO
 
-"""Execução e avaliação dos experimentos de classificação."""
 
 from sklearn.model_selection import GridSearchCV, StratifiedKFold
 
