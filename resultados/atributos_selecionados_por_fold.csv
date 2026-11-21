@@ -1,0 +1,11 @@
+modelo,fold,n_atributos,atributos_mantidos
+KNN (k=15),1,10,"Area, MajorAxisLength, AspectRatio, Eccentricity, Extent, Solidity, Roundness, ShapeFactor1, ShapeFactor2, ShapeFactor4"
+KNN (k=15),2,10,"Area, MajorAxisLength, AspectRatio, Eccentricity, Extent, Solidity, Roundness, ShapeFactor1, ShapeFactor2, ShapeFactor4"
+KNN (k=15),3,10,"Area, MajorAxisLength, AspectRatio, Eccentricity, Extent, Solidity, Roundness, ShapeFactor1, ShapeFactor2, ShapeFactor4"
+KNN (k=15),4,10,"Area, MajorAxisLength, AspectRatio, Eccentricity, Extent, Solidity, Roundness, ShapeFactor1, ShapeFactor2, ShapeFactor4"
+KNN (k=15),5,10,"Area, MajorAxisLength, AspectRatio, Eccentricity, Extent, Solidity, Roundness, ShapeFactor1, ShapeFactor2, ShapeFactor4"
+SVM (C=10),1,10,"Area, MajorAxisLength, AspectRatio, Eccentricity, Extent, Solidity, Roundness, ShapeFactor1, ShapeFactor2, ShapeFactor4"
+SVM (C=10),2,10,"Area, MajorAxisLength, AspectRatio, Eccentricity, Extent, Solidity, Roundness, ShapeFactor1, ShapeFactor2, ShapeFactor4"
+SVM (C=10),3,10,"Area, MajorAxisLength, AspectRatio, Eccentricity, Extent, Solidity, Roundness, ShapeFactor1, ShapeFactor2, ShapeFactor4"
+SVM (C=10),4,10,"Area, MajorAxisLength, AspectRatio, Eccentricity, Extent, Solidity, Roundness, ShapeFactor1, ShapeFactor2, ShapeFactor4"
+SVM (C=10),5,10,"Area, MajorAxisLength, AspectRatio, Eccentricity, Extent, Solidity, Roundness, ShapeFactor1, ShapeFactor2, ShapeFactor4"
